@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roegut Lab | Estudio de Fotografía de Autor & Dirección Creativa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --negro-absoluto: #080808;
+            --oro-viejo: #C9A96E;
+            --oro-claro: #E8D4A8;
+            --crema: #F0EBE1;
+            --carbon: #121212;
+        }
+
+        html, body { 
+            background-color: var(--negro-absoluto) !important; 
+            color: var(--crema);
+            font-family: 'Cormorant Garamond', Georgia, serif; 
+        }
+
+        .font-cinzel { font-family: 'Cinzel', serif; }
+        .font-mono-studio { font-family: 'DM Mono', monospace; }
+
+        .bg-studio-premium {
+            background: radial-gradient(circle at 50% 25%, #1c1813 0%, var(--negro-absoluto) 80%) !important;
+        }
+
+        /* Ruido sutil fílmico de fondo */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.025'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 50;
+        }
+    </style>
+</head>
+<body class="bg-studio-premium antialiased selection:bg-[#C9A96E] selection:text-black min-h-screen pb-10 relative overflow-x-hidden">
+
+    <div class="absolute top-[2%] right-[-10%] w-[500px] h-[500px] bg-[#C9A96E]/5 rounded-full blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-[40%] left-[-10%] w-[600px] h-[600px] bg-[#C9A96E]/3 rounded-full blur-[150px] pointer-events-none"></div>
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#080808]/80 backdrop-blur-md border-b border-white/[0.03] shadow-2xl">
+        <div class="max-w-6xl mx-auto px-8 h-24 flex items-center justify-between">
+            <a href="index.html" class="font-cinzel text-sm font-semibold tracking-[0.3em] text-[#C9A96E] uppercase transition-colors hover:text-[#E8D4A8]">
+                ROEGUT <span class="text-white font-light tracking-[0.2em] opacity-60 text-xs">/ LAB</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-10 font-mono-studio text-[10px] tracking-[0.2em] uppercase text-gray-400">
+                <a href="#servicios" class="hover:text-[#C9A96E] transition-colors">Servicios</a>
+                <a href="#portfolio" class="hover:text-[#C9A96E] transition-colors">Portafolio</a>
+                <a href="#proceso" class="hover:text-[#C9A96E] transition-colors">El Método</a>
+                <a href="#paquetes" class="hover:text-[#C9A96E] transition-colors">Inversión</a>
+                <a href="#contacto" class="px-6 py-3 bg-[#C9A96E] text-black font-medium tracking-[0.15em] hover:bg-[#E8D4A8] transition-all duration-300 shadow-xl">Reservar Comisión</a>
+            </div>
+        </div>
+    </nav>
+
+    <a href="https://wa.me/51997131826" target="_blank" class="fixed bottom-8 right-8 z-50 bg-[#121212] text-[#C9A96E] border border-[#C9A96E]/30 w-14 h-14 rounded-full flex items-center justify-center text-xl shadow-2xl hover:border-[#C9A96E] hover:scale-110 transition-all duration-300">💬</a>
+
+    <header class="relative min-h-screen flex items-center pt-24 px-8 max-w-5xl mx-auto z-10">
+        <div class="grid md:grid-cols-12 gap-16 items-center w-full">
+            <div class="md:col-span-8 space-y-8">
+                <span class="inline-block font-mono-studio text-[#C9A96E] text-[9px] tracking-[0.3em] uppercase border-b border-[#C9A96E]/30 pb-1">Lima, Perú — Private Studio & Fine Art</span>
+                <h1 class="font-cinzel text-4xl md:text-6xl font-light tracking-wide leading-[1.1] text-[#F0EBE1]">
+                    La imagen <br><span class="font-light italic text-[#C9A96E]">que te define.</span>
+                </h1>
+                <p class="text-gray-400 text-base md:text-lg max-w-md font-light leading-relaxed italic">
+                    Retrato de autor, moda editorial y conceptos visuales atemporales. Una exploración meticulosa de la luz Rembrandt, las texturas físicas y la intención artística.
+                </p>
+                <div class="pt-4 flex flex-wrap gap-6 font-mono-studio text-[10px] tracking-[0.2em] uppercase">
+                    <a href="#servicios" class="px-7 py-4 bg-[#C9A96E] text-black font-medium hover:bg-[#E8D4A8] transition-all duration-300">Ver Catálogo de Servicios</a>
+                    <a href="#contacto" class="px-7 py-4 border border-white/10 text-white font-medium hover:bg-white/[0.02] hover:border-white/20 transition-all duration-300">Consultar Disponibilidad</a>
+                </div>
+            </div>
+            
+            <div class="md:col-span-4 hidden md:block">
+                <div class="overflow-hidden bg-black border border-white/[0.05] p-3 aspect-[3/4] shadow-2xl">
+                    <img src="tu-foto-estudio.jpg" alt="Javier Roeder Studio" class="w-full h-full object-cover grayscale opacity-70 hover:opacity-90 hover:scale-[1.02] transition-all duration-1000">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="w-full bg-[#121212] border-y border-white/[0.05] py-6 px-8 overflow-hidden text-center relative z-10">
+        <span class="font-cinzel text-[#C9A96E] text-xs md:text-sm tracking-[0.25em] uppercase block">"Fotografía conceptual antes de que se pronuncie una sola palabra"</span>
+    </div>
+
+    <section id="servicios" class="py-36 px-8 max-w-6xl mx-auto relative z-10">
+        <div class="text-center space-y-3 mb-24">
+            <span class="font-mono-studio text-[#C9A96E] text-[9px] tracking-[0.3em] uppercase block">01 / Soluciones de Autor</span>
+            <h2 class="font-cinzel text-3xl md:text-4xl font-light tracking-widest text-white uppercase">Áreas de Especialidad</h2>
+            <div class="w-12 h-[1px] bg-[#C9A96E]/50 mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="bg-[#121212] border border-white/[0.04] p-8 flex flex-col justify-between hover:border-[#C9A96E]/30 transition-all duration-500 shadow-xl group">
+                <div class="space-y-6">
+                    <div class="font-mono-studio text-gray-600 text-xs">// 01</div>
+                    <h3 class="font-cinzel text-base font-medium text-white tracking-widest uppercase group-hover:text-[#C9A96E] transition-colors">Retrato de Autor</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">Estudio minucioso de la fisonomía y el carácter bajo esquemas de luz dramática. Diseñado para directores, ejecutivos de alto perfil y legados personales.</p>
+                </div>
+                <div class="font-mono-studio text-[10px] tracking-wider text-[#C9A96E] pt-6 mt-8 border-t border-white/[0.03]">Desde S/ 250 • Curaduría Incluida</div>
+            </div>
+
+            <div class="bg-[#121212] border border-white/[0.04] p-8 flex flex-col justify-between hover:border-[#C9A96E]/30 transition-all duration-500 shadow-xl group">
+                <div class="space-y-6">
+                    <div class="font-mono-studio text-gray-600 text-xs">// 02</div>
+                    <h3 class="font-cinzel text-base font-medium text-white tracking-widest uppercase group-hover:text-[#C9A96E] transition-colors">Moda & Lookbooks</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">Narrativas visuales sofisticadas para diseñadores y firmas de alta costura. Conceptualización de catálogos con dirección artística integral de principio a fin.</p>
+                </div>
+                <div class="font-mono-studio text-[10px] tracking-wider text-[#C9A96E] pt-6 mt-8 border-t border-white/[0.03]">Desde S/ 400 • Media Jornada Editorial</div>
+            </div>
+
+            <div class="bg-[#121212] border border-white/[0.04] p-8 flex flex-col justify-between hover:border-[#C9A96E]/30 transition-all duration-500 shadow-xl group">
+                <div class="space-y-6">
+                    <div class="font-mono-studio text-gray-600 text-xs">// 03</div>
+                    <h3 class="font-cinzel text-base font-medium text-white tracking-widest uppercase group-hover:text-[#C9A96E] transition-colors">Still Life Comercial</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">Composiciones artísticas fijas para productos premium, joyería y alta gastronomía. Iluminación macro enfocada en la pureza de texturas y materiales.</p>
+                </div>
+                <div class="font-mono-studio text-[10px] tracking-wider text-[#C9A96E] pt-6 mt-8 border-t border-white/[0.03]">Desde S/ 30 • Por Pieza Curada</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-20 px-8 max-w-6xl mx-auto relative z-10">
+        <div class="text-center space-y-3 mb-24">
+            <span class="font-mono-studio text-[#C9A96E] text-[9px] tracking-[0.3em] uppercase block">02 / Exhibición de Piezas</span>
+            <h2 class="font-cinzel text-3xl md:text-4xl font-light tracking-widest text-white uppercase">El Archivo Reciente</h2>
+            <div class="w-12 h-[1px] bg-[#C9A96E]/50 mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="border border-white/[0.05] bg-black/60 p-2 relative group aspect-[3/4] overflow-hidden">
+                <img src="retrato-thumbnail.jpg" alt="Fine Art Retrato" class="w-full h-full object-cover grayscale opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700">
+                <div class="absolute bottom-6 left-6 z-10 font-cinzel text-[11px] tracking-widest uppercase text-[#C9A96E]">Portraiture</div>
+            </div>
+            <div class="border border-white/[0.05] bg-black/60 p-2 relative group aspect-[3/4] overflow-hidden">
+                <img src="retratos-moda.jpg" alt="Editorial Moda" class="w-full h-full object-cover grayscale opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700">
+                <div class="absolute bottom-6 left-6 z-10 font-cinzel text-[11px] tracking-widest uppercase text-[#C9A96E]">Editorial Fashion</div>
+            </div>
+            <div class="border border-white/[0.05] bg-black/60 p-2 relative group aspect-[3/4] overflow-hidden">
+                <img src="atargatis-thumbnail.jpg" alt="Still Life" class="w-full h-full object-cover grayscale opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700">
+                <div class="absolute bottom-6 left-6 z-10 font-cinzel text-[11px] tracking-widest uppercase text-[#C9A96E]">Commercial Goods</div>
+            </div>
+            <div class="border border-white/[0.05] bg-black/60 p-2 relative group aspect-[3/4] overflow-hidden">
+                <img src="artistica-thumbnail.jpg" alt="Conceptual" class="w-full h-full object-cover grayscale opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700">
+                <div class="absolute bottom-6 left-6 z-10 font-cinzel text-[11px] tracking-widest uppercase text-[#C9A96E]">Fine Art Pieces</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proceso" class="py-36 px-8 max-w-6xl mx-auto relative z-10">
+        <div class="text-center space-y-3 mb-24">
+            <span class="font-mono-studio text-[#C9A96E] text-[9px] tracking-[0.3em] uppercase block">03 / El Estándar de Trabajo</span>
+            <h2 class="font-cinzel text-3xl md:text-4xl font-light tracking-widest text-white uppercase">El Método de Co-Creación</h2>
+            <div class="w-12 h-[1px] bg-[#C9A96E]/50 mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="p-8 bg-[#121212] border border-white/[0.03] space-y-4">
+                <span class="font-mono-studio text-[#C9A96E] text-[10px] tracking-widest block">I. CONSULTORÍA</span>
+                <p class="text-gray-400 text-sm font-light leading-relaxed font-sans">Sesión analítica privada para alinear las intenciones expresivas de la marca o perfil antes del rodaje técnico.</p>
+            </div>
+            <div class="p-8 bg-[#121212] border border-white/[0.03] space-y-4">
+                <span class="font-mono-studio text-[#C9A96E] text-[10px] tracking-widest block">II. CURADURÍA</span>
+                <p class="text-gray-400 text-sm font-light leading-relaxed font-sans">Diseño del moodboard de iluminación Rembrandt, encuadres ópticos y dirección de arte conceptual de la obra.</p>
+            </div>
+            <div class="p-8 bg-[#121212] border border-white/[0.03] space-y-4">
+                <span class="font-mono-studio text-[#C9A96E] text-[10px] tracking-widest block">III. PRODUCCIÓN</span>
+                <p class="text-gray-400 text-sm font-light leading-relaxed font-sans">Ejecución en entorno controlado de laboratorio fotográfico con dirección rigurosa y activa de encuadre y pose.</p>
+            </div>
+            <div class="p-8 bg-[#121212] border border-white/[0.03] space-y-4">
+                <span class="font-mono-studio text-[#C9A96E] text-[10px] tracking-widest block">IV. POST-PRODUCCIÓN</span>
+                <p class="text-gray-400 text-sm font-light leading-relaxed font-sans">Calibración cromática cinematográfica, grano fílmico de autor y entrega en galerías cifradas en un lapso de 48 a 72 horas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="paquetes" class="py-20 px-8 max-w-6xl mx-auto relative z-10">
+        <div class="text-center space-y-3 mb-24">
+            <span class="font-mono-studio text-[#C9A96E] text-[9px] tracking-[0.3em] uppercase block">04 / Comisiones Estructuradas</span>
+            <h2 class="font-cinzel text-3xl md:text-4xl font-light tracking-widest text-white uppercase">Inversión & Coberturas</h2>
+            <div class="w-12 h-[1px] bg-[#C9A96E]/50 mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+            <div class="bg-[#121212] border border-white/[0.04] p-8 space-y-8 flex flex-col justify-between min-h-[480px]">
+                <div class="space-y-4">
+                    <span class="font-mono-studio text-[9px] uppercase tracking-[0.25em] text-gray-500 block">01 / Essential Commission</span>
+                    <h3 class="font-cinzel text-xl font-medium text-white tracking-widest uppercase">Básico</h3>
+                    <div class="font-cinzel text-3xl font-light text-[#C9A96E] pt-2">S/ 180 <span class="text-xs text-gray-500 font-mono-studio tracking-normal">/ 1 Hr Session</span></div>
+                    <ul class="space-y-3 text-sm text-gray-400 font-light pt-6 border-t border-white/[0.04] font-sans">
+                        <li>• 1 hora de producción en estudio privado</li>
+                        <li>• 1 cambio arquitectónico de vestuario</li>
+                        <li>• 10 piezas maestras digitales con retoque fino</li>
+                        <li>• Despliegue en galería digital cifrada</li>
+                    </ul>
+                </div>
+                <a href="#contacto" class="w-full text-center py-4 font-mono-studio text-[10px] tracking-[0.2em] uppercase text-white border border-white/10 hover:border-[#C9A96E] hover:text-[#C9A96E] transition-all duration-300">Solicitar Comisión Básica</a>
+            </div>
+
+            <div class="bg-[#161411] border-2 border-[#C9A96E] p-8 space-y-8 flex flex-col justify-between min-h-[510px] relative shadow-2xl shadow-[#C9A96E]/5">
+                <span class="absolute -top-3.5 right-8 bg-[#C9A96E] text-black px-4 py-1 font-mono-studio text-[8px] font-bold uppercase tracking-[0.2em]">Most Requested</span>
+                <div class="space-y-4">
+                    <span class="font-mono-studio text-[9px] uppercase tracking-[0.25em] text-[#C9A96E] block">02 / Portfolio Expansion</span>
+                    <h3 class="font-cinzel text-xl font-medium text-white tracking-widest uppercase">Profesional</h3>
+                    <div class="font-cinzel text-3xl font-light text-[#C9A96E] pt-2">S/ 380 <span class="text-xs text-gray-500 font-mono-studio tracking-normal">/ 2-3 Hrs Session</span></div>
+                    <ul class="space-y-3 text-sm text-gray-300 font-light pt-6 border-t border-white/[0.04] font-sans">
+                        <li>• Hasta 3 horas dedicadas de producción artística</li>
+                        <li>• 3 variaciones de iluminación y fondos cromáticos</li>
+                        <li>• 25 negativos digitales revelados bajo estándar de autor</li>
+                        <li>• Co-dirección de pose y gesticulación fina</li>
+                        <li>• Formatos maestro para impresión y prensa</li>
+                        <li>• Procesamiento prioritario con entrega en 48h</li>
+                    </ul>
+                </div>
+                <a href="#contacto" class="w-full text-center py-4 bg-[#C9A96E] text-black font-mono-studio text-[10px] tracking-[0.2em] uppercase font-semibold hover:bg-[#E8D4A8] transition-all duration-300">Agendar Sesión Profesional</a>
+            </div>
+
+            <div class="bg-[#121212] border border-white/[0.04] p-8 space-y-8 flex flex-col justify-between min-h-[480px]">
+                <div class="space-y-4">
+                    <span class="font-mono-studio text-[9px] uppercase tracking-[0.25em] text-gray-500 block">03 / Full Brand Campaign</span>
+                    <h3 class="font-cinzel text-xl font-medium text-white tracking-widest uppercase">Producción</h3>
+                    <div class="font-cinzel text-3xl font-light text-[#C9A96E] pt-2">S/ 700 <span class="text-xs text-gray-500 font-mono-studio tracking-normal">/ Half Day</span></div>
+                    <ul class="space-y-3 text-sm text-gray-400 font-light pt-6 border-t border-white/[0.04] font-sans">
+                        <li>• Media jornada completa de producción (4 horas)</li>
+                        <li>• Dirección de arte y conceptualización previa</li>
+                        <li>• 50+ piezas artísticas listas para pauta y catálogo</li>
+                        <li>• Cortometraje en formato vertical (Making-Of)</li>
+                        <li>• Licencia de propiedad intelectual comercial ilimitada</li>
+                    </ul>
+                </div>
+                <a href="#contacto" class="w-full text-center py-4 font-mono-studio text-[10px] tracking-[0.2em] uppercase text-white border border-white/10 hover:border-[#C9A96E] hover:text-[#C9A96E] transition-all duration-300">Consultar Producción Completa</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-36 px-8 max-w-4xl mx-auto text-center space-y-16 relative z-10">
+        <div class="space-y-4">
+            <span class="font-mono-studio text-[#C9A96E] text-[9px] tracking-[0.3em] uppercase block">Comisiones Nacionales & Internacionales</span>
+            <h2 class="font-cinzel text-3xl md:text-5xl font-light tracking-wide text-white uppercase">Iniciar Consultoría</h2>
+            <div class="w-12 h-[1px] bg-[#C9A96E]/50 mx-auto mt-4"></div>
+        </div>
+        
+        <div class="grid sm:grid-cols-3 gap-8 font-mono-studio text-[10px] tracking-widest uppercase">
+            <a href="mailto:javierroederg@gmail.com" class="p-8 bg-[#121212] border border-white/[0.04] hover:border-[#C9A96E]/40 transition-all duration-300 block shadow-2xl">
+                <span class="text-xl block mb-3">✉️</span>
+                <span class="text-gray-400 font-medium block">Despacho Digital</span>
+                <span class="block text-[11px] text-[#C9A96E] mt-3 lowercase font-sans tracking-normal">javierroederg@gmail.com</span>
+            </a>
+            <a href="https://wa.me/51997131826" target="_blank" class="p-8 bg-[#121212] border border-white/[0.04] hover:border-[#C9A96E]/40 transition-all duration-300 block shadow-2xl">
+                <span class="text-xl block mb-3">💬</span>
+                <span class="text-gray-400 font-medium block">Línea Directa</span>
+                <span class="block text-xs text-white mt-3 font-sans tracking-normal font-medium">+51 997 131 826</span>
+            </a>
+            <a href="https://instagram.com/roegut.lab" target="_blank" class="p-8 bg-[#121212] border border-white/[0.04] hover:border-[#C9A96E]/40 transition-all duration-300 block shadow-2xl">
+                <span class="text-xl block mb-3">📸</span>
+                <span class="text-gray-400 font-medium block">Curaduría Instagram</span>
+                <span class="block text-xs text-[#C9A96E] mt-3 font-sans tracking-normal font-medium">@roegut.lab</span>
+            </a>
+        </div>
+
+        <div class="bg-[#121212] border border-white/[0.05] rounded-none p-10 text-left space-y-6 max-w-2xl mx-auto mt-16 shadow-2xl">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="flex flex-col space-y-2">
+                    <label class="font-mono-studio text-[9px] tracking-wider text-gray-500 uppercase">Nombre / Firma</label>
+                    <input type="text" id="form-nombre" placeholder="Tu nombre o marca" class="bg-black/60 border border-white/10 rounded-none p-3.5 text-sm text-white placeholder-gray-700 outline-none focus:border-[#C9A96E] transition-colors font-sans">
+                </div>
+                <div class="flex flex-col space-y-2">
+                    <label class="font-mono-studio text-[9px] tracking-wider text-gray-500 uppercase">Canal de Enlace</label>
+                    <input type="text" id="form-contacto" placeholder="WhatsApp o Correo" class="bg-black/60 border border-white/10 rounded-none p-3.5 text-sm text-white placeholder-gray-700 outline-none focus:border-[#C9A96E] transition-colors font-sans">
+                </div>
+            </div>
+            <div class="flex flex-col space-y-2">
+                <label class="font-mono-studio text-[9px] tracking-wider text-gray-500 uppercase">Naturaleza de la Comisión</label>
+                <select id="form-servicio" class="bg-black/60 border border-white/10 rounded-none p-3.5 text-sm text-gray-400 outline-none focus:border-[#C9A96E] focus:text-white transition-colors font-sans appearance-none">
+                    <option value="Consulta General">Selecciona un servicio</option>
+                    <option value="Retrato de Autor">Retrato de Autor</option>
+                    <option value="Moda & Lookbooks">Moda & Lookbooks</option>
+                    <option value="Still Life Comercial">Still Life Comercial</option>
+                    <option value="Producción de Campaña Completa">Producción de Campaña Ilimitada</option>
+                </select>
+            </div>
+            <div class="flex flex-col space-y-2">
+                <label class="font-mono-studio text-[9px] tracking-wider text-gray-500 uppercase">Especificaciones del Proyecto</label>
+                <textarea id="form-mensaje" placeholder="Describe brevemente las necesidades artísticas de tu campaña o perfil..." rows="4" class="bg-black/60 border border-white/10 rounded-none p-3.5 text-sm text-white placeholder-gray-700 outline-none focus:border-[#C9A96E] transition-colors resize-none font-sans"></textarea>
+            </div>
+            <button onclick="sendWA()" class="w-full bg-[#C9A96E] text-black font-mono-studio text-[10px] tracking-[0.2em] font-bold uppercase py-4 hover:bg-[#E8D4A8] transition-colors duration-300">Transmitir Detalles Vía WhatsApp →</button>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/[0.03] text-center font-mono-studio text-[9px] text-gray-600 tracking-[0.2em] uppercase relative z-10">
+        <p>&copy; 2026 Roegut Lab. Todos los derechos reservados. Curaduría y velocidad visual de extremo a extremo.</p>
+    </footer>
+
+    <script>
+        function sendWA() {
+            const nombre = document.getElementById('form-nombre').value || 'Cliente';
+            const contacto = document.getElementById('form-contacto').value || 'No especificado';
+            const servicio = document.getElementById('form-servicio').value;
+            const mensaje = document.getElementById('form-mensaje').value || 'Sin detalles';
+            
+            const textoMensaje = encodeURIComponent(`Saludos Javier, soy ${nombre} (${contacto}). Deseo solicitar una comisión para: ${servicio}. Detalles del proyecto: ${mensaje}`);
+            window.open(`https://wa.me/51997131826?text=${textoMensaje}`, '_blank');
+        }
+    </script>
+
+</body>
+</html>
